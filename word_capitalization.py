@@ -8,7 +8,12 @@
 
 
 def capitalize_word(word):
-    return word.capitalize()
+
+    cap = word[0].upper()
+    
+    rest_of_word = word[1:]
+    
+    return f"{cap}{rest_of_word}"
 
 your_word = input("Enter the word: ")
 
