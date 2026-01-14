@@ -50,7 +50,6 @@ def short_the_word(word):
         print(word)
 
     
-all_words = []
 
 try:
     number_of_words = int(input("How many words you want to enter?(Integer only) : "))
