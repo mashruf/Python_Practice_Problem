@@ -53,7 +53,7 @@ def short_the_word(word):
 
 try:
     number_of_words = int(input("How many words you want to enter?(Integer only) : "))
-except ValueError as e:
+except ValueError:
     print("Enter a number")
 else:
     for i in range(1, number_of_words+1):
