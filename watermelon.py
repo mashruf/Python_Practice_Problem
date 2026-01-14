@@ -32,7 +32,7 @@ try:
 except ValueError:
     print("Input is not an integer!")
 else:
-    if weight_in_kg>=1 and weight_in_kg<=100:
+    if weight_in_kg >= 1 and weight_in_kg <= 100:
         print(split(weight_in_kg))
     else:
         print("Weight is out of limit!")
